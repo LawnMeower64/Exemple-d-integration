@@ -59,6 +59,8 @@ if (!mouseLeftButtonHeld && boxIsPressed) {
     physics_apply_impulse(x, y, impulseX, impulseY);
     
     boxIsPressed = false;
+	
+	alarm[0] = 60;
 }
 
 if (!mouseLeftButtonHeld) {
