@@ -8,8 +8,8 @@
   "name":"obj_block_hit_default",
   "overriddenProperties":[],
   "parent":{
-    "name":"Static",
-    "path":"folders/Objects/Blocks/Static.yy",
+    "name":"Blocks",
+    "path":"folders/Objects/Blocks.yy",
   },
   "parentObjectId":null,
   "persistent":false,
