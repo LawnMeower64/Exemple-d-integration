@@ -1,0 +1,57 @@
+mouseLeftButtonHeld = mouse_check_button(mb_left);
+
+middleWidth = self.sprite_width;   // on n'aime pas la redondance   @palleja ou es tu
+middleHeight = self.sprite_height;
+
+function mouseIsInBox() {
+	return (mouse_x >= x - middleWidth &&
+			mouse_x <= x + middleWidth &&
+			mouse_y >= y - middleHeight &&
+			mouse_y <= y + middleHeight);
+}
+
+
+if (!variable_instance_exists(id, "boxIsPressed")) {
+    boxIsPressed = false;
+}
+
+
+
+if (mouseLeftButtonHeld && mouseIsInBox() && !boxIsPressed) {
+	boxIsPressed = true;
+}
+
+if (boxIsPressed) {
+	centerX = x;
+    centerY = y;
+    distance = point_distance(mouse_x, mouse_y, centerX, centerY);
+    angle = point_direction(mouse_x, mouse_y, centerX, centerY);
+}
+
+if (!mouseLeftButtonHeld && boxIsPressed) {
+	var arrowLength = clamp(distance, 30, 200);
+	
+	
+	
+	if (arrowLength < 40) {
+		boxIsPressed = false;
+		return;
+	}
+	
+    var powerPercent = (arrowLength - 30) / 30;
+	
+    var minPower = 5;
+    var maxPower = 75;
+    var powerVal = minPower + (powerPercent * (maxPower - minPower));
+	
+    var impulseX = lengthdir_x(powerVal, angle);
+    var impulseY = lengthdir_y(powerVal, angle);
+    
+    physics_apply_impulse(x, y, impulseX, impulseY);
+    
+    boxIsPressed = false;
+}
+
+if (!mouseLeftButtonHeld) {
+    boxIsPressed = false;
+}
