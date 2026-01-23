@@ -59,6 +59,11 @@ if (!mouseLeftButtonHeld && boxIsPressed) {
     physics_apply_impulse(x, y, impulseX, impulseY);
     
     boxIsPressed = false;
+	
+	audio_play_sound(snd_boing, 1, false);
+	
+	self.image_xscale = 1;
+	self.image_yscale = 1;
 }
 
 if (!mouseLeftButtonHeld) {

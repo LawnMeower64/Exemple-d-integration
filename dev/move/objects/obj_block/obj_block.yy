@@ -11,7 +11,10 @@
     "name":"Tests",
     "path":"folders/Objects/Blocks/Static/Tests.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_block_hit_default",
+    "path":"objects/obj_block_hit_default/obj_block_hit_default.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.0,
   "physicsDensity":1E+12,
