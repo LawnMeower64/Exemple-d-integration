@@ -14,7 +14,7 @@
   "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.0,
-  "physicsDensity":1E+11,
+  "physicsDensity":1E+35,
   "physicsFriction":0.0,
   "physicsGroup":1,
   "physicsKinematic":false,

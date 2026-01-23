@@ -11,7 +11,7 @@ var powerVal = minPower + (powerPercent * (maxPower - minPower));
 	
 var impulseX = lengthdir_x(powerVal, angle);
 var impulseY = lengthdir_y(powerVal, angle);
-    
+
 physics_apply_impulse(x, y, impulseX, impulseY);
 
 alarm[0] = 60;
