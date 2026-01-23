@@ -1,6 +1,8 @@
 self.image_angle = 0; // il suffisait juste de le mettre avant le draw ...
 draw_self();
 
+
+
 function updateColorDependingOnStep(arrowLength) {
     var color;
     

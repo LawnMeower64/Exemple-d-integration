@@ -6,7 +6,7 @@ var arrowLength = clamp(distance, 30, 200);
 var powerPercent = (arrowLength - 30) / 30;
 	
 var minPower = 5;
-var maxPower = 75;
+var maxPower = 40;
 var powerVal = minPower + (powerPercent * (maxPower - minPower));
 	
 var impulseX = lengthdir_x(powerVal, angle);

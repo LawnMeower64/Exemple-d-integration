@@ -74,8 +74,11 @@ if (!mouseLeftButtonHeld && boxIsPressed) {
 if (!mouseLeftButtonHeld) {
     boxIsPressed = false;
 }
-if(!place_meeting(x,y,obj_block)){
-	sprite_index=IdlePersoBressom;
+
+
+if(place_meeting(x,y,obj_border)){
+	sprite_index=persoBressomhit;
+	
 }
 
 
