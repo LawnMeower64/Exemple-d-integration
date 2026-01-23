@@ -10,6 +10,17 @@ function mouseIsInBox() {
 			mouse_y <= y + middleHeight);
 }
 
+/*function isTouchingWall() {
+	var nearestBlock = instance_nearest(x, y, obj_block_parent);
+	
+	show_debug_message("riz cordonnees: {0}, {1}", nearestBlock.x, nearestBlock.y);
+	 
+	return (x + middleWidth >= nearestBlock.x - (nearestBlock.sprite_width / 2) &&
+			x - middleWidth <= x + (nearestBlock.sprite_width / 2) &&
+			y >= y - (nearestBlock.sprite_height / 2) &&
+			y <= y + (nearestBlock.sprite_height / 2));
+}*/
+
 
 if (!variable_instance_exists(id, "boxIsPressed")) {
     boxIsPressed = false;
@@ -30,8 +41,6 @@ if (boxIsPressed) {
 
 if (!mouseLeftButtonHeld && boxIsPressed) {
 	var arrowLength = clamp(distance, 30, 200);
-	
-	
 	
 	if (arrowLength < 40) {
 		boxIsPressed = false;
@@ -55,3 +64,7 @@ if (!mouseLeftButtonHeld && boxIsPressed) {
 if (!mouseLeftButtonHeld) {
     boxIsPressed = false;
 }
+
+/*if (isTouchingWall()) {
+	show_debug_message("je suis toucheeeeeeeee");
+}*/
