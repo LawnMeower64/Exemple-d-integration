@@ -22,6 +22,7 @@ function mouseIsInBox() {
 }*/
 
 
+
 if (!variable_instance_exists(id, "boxIsPressed")) {
     boxIsPressed = false;
 }
@@ -32,12 +33,14 @@ if (mouseLeftButtonHeld && mouseIsInBox() && !boxIsPressed) {
 	boxIsPressed = true;
 }
 
+
 if (boxIsPressed) {
 	centerX = x;
     centerY = y;
     distance = point_distance(mouse_x, mouse_y, centerX, centerY);
     angle = point_direction(mouse_x, mouse_y, centerX, centerY);
 }
+
 
 if (!mouseLeftButtonHeld && boxIsPressed) {
 	var arrowLength = clamp(distance, 30, 200);
@@ -61,9 +64,19 @@ if (!mouseLeftButtonHeld && boxIsPressed) {
     boxIsPressed = false;
 }
 
+
+
 if (!mouseLeftButtonHeld) {
     boxIsPressed = false;
 }
+if(!place_meeting(x,y,obj_block)){
+	sprite_index=IdlePersoBressom;
+}
+
+
+
+
+
 
 /*if (isTouchingWall()) {
 	show_debug_message("je suis toucheeeeeeeee");
