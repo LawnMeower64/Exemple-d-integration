@@ -20,7 +20,7 @@
   "physicsKinematic":false,
   "physicsLinearDamping":0.0,
   "physicsObject":true,
-  "physicsRestitution":5.0,
+  "physicsRestitution":1.0,
   "physicsSensor":false,
   "physicsShape":1,
   "physicsShapePoints":[
