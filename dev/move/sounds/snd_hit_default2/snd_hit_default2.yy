@@ -15,7 +15,7 @@
   "name":"snd_hit_default2",
   "parent":{
     "name":"Default",
-    "path":"folders/Sounds/HitSound/Default.yy",
+    "path":"folders/Sounds/SFX/HitSound/Default.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

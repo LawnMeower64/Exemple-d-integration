@@ -36,8 +36,8 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"sprbl_box",
-    "path":"sprites/sprbl_box/sprbl_box.yy",
+    "name":"spr_better_crate",
+    "path":"sprites/spr_better_crate/spr_better_crate.yy",
   },
   "spriteMaskId":null,
   "visible":true,

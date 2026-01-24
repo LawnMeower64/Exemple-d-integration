@@ -15,7 +15,7 @@
   "name":"snd_death",
   "parent":{
     "name":"Death",
-    "path":"folders/Sounds/HitSound/Death.yy",
+    "path":"folders/Sounds/SFX/HitSound/Death.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

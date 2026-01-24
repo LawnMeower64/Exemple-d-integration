@@ -1,1 +1,1 @@
-room_goto_next();
+room_goto(W1_1);

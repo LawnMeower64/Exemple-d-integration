@@ -11,7 +11,10 @@
     "name":"Tests",
     "path":"folders/Objects/Blocks/Static/Tests.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_block_hit_default",
+    "path":"objects/obj_block_hit_default/obj_block_hit_default.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.0,
   "physicsDensity":1E+35,
@@ -35,8 +38,8 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"sprbl_border",
-    "path":"sprites/sprbl_border/sprbl_border.yy",
+    "name":"sprbl_TREE",
+    "path":"sprites/sprbl_TREE/sprbl_TREE.yy",
   },
   "spriteMaskId":null,
   "visible":true,

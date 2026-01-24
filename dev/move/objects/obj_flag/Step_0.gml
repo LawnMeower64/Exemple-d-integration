@@ -20,6 +20,8 @@ if (!inCutscene && isPlayerInFlag()) {
 	
 	FillGUI(.25, .5, 0.25, #FFFFFF);
 	
+	audio_play_sound(snd_win, 5, false);
+	
 	waitThen(.75, function() {
 		if (variable_instance_exists(id, "LevelTP") && id.LevelTP != noone) {
 			plr.currentLevel = id.LevelTP;

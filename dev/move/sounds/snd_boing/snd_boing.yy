@@ -15,7 +15,7 @@
   "name":"snd_boing",
   "parent":{
     "name":"Input",
-    "path":"folders/Sounds/Input.yy",
+    "path":"folders/Sounds/SFX/Input.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

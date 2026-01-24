@@ -15,7 +15,7 @@
   "name":"snd_break",
   "parent":{
     "name":"Break",
-    "path":"folders/Sounds/HitSound/Break.yy",
+    "path":"folders/Sounds/SFX/HitSound/Break.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

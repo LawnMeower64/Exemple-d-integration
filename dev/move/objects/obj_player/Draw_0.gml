@@ -3,10 +3,6 @@ depth = -10;
 self.image_angle = 0; // il suffisait juste de le mettre avant le draw ...
 draw_self();
 
-<<<<<<< HEAD
-=======
-
->>>>>>> refs/remotes/origin/main
 function updateColorDependingOnStep(arrowLength) {
     var color;
     

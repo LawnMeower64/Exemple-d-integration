@@ -44,8 +44,6 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"spr_placeholder",
-    "path":"sprites/spr_placeholder/spr_placeholder.yy",
     "name":"IdlePersoBressom",
     "path":"sprites/IdlePersoBressom/IdlePersoBressom.yy",
   },

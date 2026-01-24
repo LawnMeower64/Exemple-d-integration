@@ -39,8 +39,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_flag",
-    "path":"sprites/spr_flag/spr_flag.yy",
+    "name":"spr_actual_flag",
+    "path":"sprites/spr_actual_flag/spr_actual_flag.yy",
   },
   "spriteMaskId":null,
   "visible":true,
