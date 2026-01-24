@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"snd_hit_default3",
   "parent":{
-    "name":"HitSound",
-    "path":"folders/Sounds/HitSound.yy",
+    "name":"Default",
+    "path":"folders/Sounds/SFX/HitSound/Default.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

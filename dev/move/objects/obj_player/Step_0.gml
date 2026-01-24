@@ -27,9 +27,13 @@ if (!variable_instance_exists(id, "boxIsPressed")) {
     boxIsPressed = false;
 }
 
+if (mouseIsInBox() || boxIsPressed) {
+	cursor_sprite = spr_cursor_selecting;
+} else {
+	cursor_sprite = spr_cursor_default;
+}
 
-
-if (mouseLeftButtonHeld && mouseIsInBox() && !boxIsPressed) {
+if (mouseLeftButtonHeld && mouseIsInBox() && !boxIsPressed && CAN_CONTROL) {
 	boxIsPressed = true;
 }
 
@@ -43,6 +47,7 @@ if (boxIsPressed) {
 
 
 if (!mouseLeftButtonHeld && boxIsPressed) {
+	if (!CAN_CONTROL) { return; }
 	var arrowLength = clamp(distance, 30, 200);
 	
 	if (arrowLength < 40) {
@@ -73,18 +78,25 @@ if (!mouseLeftButtonHeld && boxIsPressed) {
 
 
 
-if (!mouseLeftButtonHeld) {
+if (!mouseLeftButtonHeld || !CAN_CONTROL) {
     boxIsPressed = false;
 }
 
 
+/*if(place_meeting(x,y,obj_border)){
+	sprite_index=persoBressomhit;	
+}
+
+if(!place_meeting(x,y,obj_block) && variable_instance_exists(id, "IdlePersoBressom")){
+	sprite_index=IdlePersoBressom;
+}*/
 
 // Si on touche le mur : lancer HIT une seule fois
 
 
 // Si on n'est pas lock : animation normale (idle)
 if (!anim_lock) {
-    sprite_index = IdlePersoBressom__3_;
+    sprite_index = IdlePersoBressom;
 }
 
 
