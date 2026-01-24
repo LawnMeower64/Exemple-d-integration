@@ -17,7 +17,6 @@
     {"$GMSpriteFrame":"v1","%Name":"1002cb0d-fa21-4a21-8800-c9d2588dbbd5","name":"1002cb0d-fa21-4a21-8800-c9d2588dbbd5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"v1","%Name":"34e90da4-e479-4411-ae1b-c09ac2037aad","name":"34e90da4-e479-4411-ae1b-c09ac2037aad","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"v1","%Name":"3c725ca4-8eca-4ec0-8a3b-4b7c58189f31","name":"3c725ca4-8eca-4ec0-8a3b-4b7c58189f31","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"c4921360-e37c-42f5-9e00-1b42ae8c62dd","name":"c4921360-e37c-42f5-9e00-1b42ae8c62dd","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -54,7 +53,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":6.0,
+    "length":5.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -64,7 +63,7 @@
     },
     "name":"persoBressomhit",
     "playback":1,
-    "playbackSpeed":6.0,
+    "playbackSpeed":15.0,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",
@@ -88,9 +87,6 @@
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3c725ca4-8eca-4ec0-8a3b-4b7c58189f31","path":"sprites/persoBressomhit/persoBressomhit.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"fdb9925a-90e4-43d9-a3a5-716f2672f687","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c4921360-e37c-42f5-9e00-1b42ae8c62dd","path":"sprites/persoBressomhit/persoBressomhit.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"009b5380-0023-453b-accd-0d2c96e55209","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

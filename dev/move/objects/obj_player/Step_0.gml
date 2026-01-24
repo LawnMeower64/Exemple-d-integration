@@ -63,7 +63,8 @@ if (!mouseLeftButtonHeld && boxIsPressed) {
     
     boxIsPressed = false;
 	
-	alarm[0] = 60;
+	alarm[1] = 60; // cooldown du tir / boing (si tu veux)
+
 	audio_play_sound(snd_boing, 1, false);
 	
 	self.image_xscale = 1;
@@ -77,13 +78,27 @@ if (!mouseLeftButtonHeld) {
 }
 
 
-if(place_meeting(x,y,obj_border)) {
-	sprite_index=persoBressomhit;
+
+// Si on touche le mur : lancer HIT une seule fois
+
+
+// Si on n'est pas lock : animation normale (idle)
+if (!anim_lock) {
+    sprite_index = IdlePersoBressom__3_;
 }
+
+
+
+/*
 
 if(!place_meeting(x,y,obj_block) && variable_instance_exists(id, "IdlePersoBressom")){
 	sprite_index=IdlePersoBressom;
+
 }
+
+
+*/
+
 
 
 /*if (isTouchingWall()) {
