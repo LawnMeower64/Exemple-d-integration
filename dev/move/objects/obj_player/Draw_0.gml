@@ -1,7 +1,7 @@
+
+depth = -10;
 self.image_angle = 0; // il suffisait juste de le mettre avant le draw ...
 draw_self();
-
-
 
 function updateColorDependingOnStep(arrowLength) {
     var color;
@@ -36,7 +36,7 @@ if (boxIsPressed && variable_instance_exists(id, "distance")) {
     var bodyHeight = sprite_get_height(spr_arrowbody);
     var bodyScale = max((arrowLength / bodyHeight) - 1, 0.1);
     
-    draw_sprite_ext(spr_arrowbody, 0, (centerX + feetX) / 2, (centerY + feetY) / 2, 
+    var arrowBody = draw_sprite_ext(spr_arrowbody, 0, (centerX + feetX) / 2, (centerY + feetY) / 2, 
 				1, bodyScale, angle - 90, arrowColor, 1);
 				
 	self.image_xscale = 1 + abs(dcos(angle)) * (arrowLength / 400);

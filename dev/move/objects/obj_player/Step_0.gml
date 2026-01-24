@@ -27,9 +27,13 @@ if (!variable_instance_exists(id, "boxIsPressed")) {
     boxIsPressed = false;
 }
 
+if (mouseIsInBox() || boxIsPressed) {
+	cursor_sprite = spr_cursor_selecting;
+} else {
+	cursor_sprite = spr_cursor_default;
+}
 
-
-if (mouseLeftButtonHeld && mouseIsInBox() && !boxIsPressed) {
+if (mouseLeftButtonHeld && mouseIsInBox() && !boxIsPressed && CAN_CONTROL) {
 	boxIsPressed = true;
 }
 
@@ -43,6 +47,7 @@ if (boxIsPressed) {
 
 
 if (!mouseLeftButtonHeld && boxIsPressed) {
+	if (!CAN_CONTROL) { return; }
 	var arrowLength = clamp(distance, 30, 200);
 	
 	if (arrowLength < 40) {
@@ -72,20 +77,18 @@ if (!mouseLeftButtonHeld && boxIsPressed) {
 
 
 
-if (!mouseLeftButtonHeld) {
+if (!mouseLeftButtonHeld || !CAN_CONTROL) {
     boxIsPressed = false;
 }
-<<<<<<< HEAD
 
 
-if(place_meeting(x,y,obj_border)){
-	sprite_index=persoBressomhit;
-	
-=======
+/*if(place_meeting(x,y,obj_border)){
+	sprite_index=persoBressomhit;	
+}
+
 if(!place_meeting(x,y,obj_block) && variable_instance_exists(id, "IdlePersoBressom")){
 	sprite_index=IdlePersoBressom;
->>>>>>> 1e4c66de997fb58bad7947b7bba4dff68b77b78e
-}
+}*/
 
 
 
