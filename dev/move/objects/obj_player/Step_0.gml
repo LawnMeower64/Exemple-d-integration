@@ -75,21 +75,15 @@ if (!mouseLeftButtonHeld && boxIsPressed) {
 if (!mouseLeftButtonHeld) {
     boxIsPressed = false;
 }
-<<<<<<< HEAD
 
 
-if(place_meeting(x,y,obj_border)){
+if(place_meeting(x,y,obj_border)) {
 	sprite_index=persoBressomhit;
-	
-=======
-if(!place_meeting(x,y,obj_block) && variable_instance_exists(id, "IdlePersoBressom")){
-	sprite_index=IdlePersoBressom;
->>>>>>> 1e4c66de997fb58bad7947b7bba4dff68b77b78e
 }
 
-
-
-
+if(!place_meeting(x,y,obj_block) && variable_instance_exists(id, "IdlePersoBressom")){
+	sprite_index=IdlePersoBressom;
+}
 
 
 /*if (isTouchingWall()) {
