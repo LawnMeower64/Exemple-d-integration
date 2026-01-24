@@ -1,5 +1,5 @@
 PV = 4;
-sprite_index = IdlePersoBressom__3_;
+sprite_index = IdlePersoBressom;
 boxIsPressed = false;
 anim_lock = false;
 shot_cd = false;

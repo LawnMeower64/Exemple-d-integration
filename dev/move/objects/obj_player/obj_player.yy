@@ -42,8 +42,8 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"IdlePersoBressom__3_",
-    "path":"sprites/IdlePersoBressom__3_/IdlePersoBressom__3_.yy",
+    "name":"IdlePersoBressom",
+    "path":"sprites/IdlePersoBressom/IdlePersoBressom.yy",
   },
   "spriteMaskId":null,
   "visible":true,

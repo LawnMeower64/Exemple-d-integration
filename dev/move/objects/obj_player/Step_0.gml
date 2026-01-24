@@ -84,7 +84,7 @@ if (!mouseLeftButtonHeld) {
 
 // Si on n'est pas lock : animation normale (idle)
 if (!anim_lock) {
-    sprite_index = IdlePersoBressom__3_;
+    sprite_index = IdlePersoBressom;
 }
 
 
